@@ -1,0 +1,28 @@
+# Compiled / object files
+*.o
+*.obj
+*.exe
+*.out
+*.lst
+*.lis
+*.lst.txt
+
+# Build directories
+build/
+out/
+bin/  # uncomment if you want to ignore binaries
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local config
+.env

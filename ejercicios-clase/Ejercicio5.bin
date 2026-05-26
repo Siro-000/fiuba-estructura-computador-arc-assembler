@@ -1,0 +1,14 @@
+!ejercisio 5 parte a 
+
+    .begin 
+    .org 2048
+
+sumaConRegistros: ld [x], %r1
+                  ld[y], %r2
+                  addcc %r1, %r2, %r3
+                  st %r3, [z]
+                  jmpl %r15 + 4, %r0
+x: 15
+y: 20
+z: 0
+    .end
